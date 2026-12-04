@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html class="no-js app-4500 page-1003" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SQL Commands</title>
+  <link rel="shortcut icon" href="https://static.oracle.com/cdn/apex/26.1.6/apex_ui/img/favicons/favicon.ico">
+  <link rel="icon" sizes="16x16" href="https://static.oracle.com/cdn/apex/26.1.6/apex_ui/img/favicons/favicon-16x16.png">
+  <link rel="icon" sizes="32x32" href="https://static.oracle.com/cdn/apex/26.1.6/apex_ui/img/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="https://static.oracle.com/cdn/apex/26.1.6/apex_ui/img/favicons/favicon-180x180.png">
+  <base href="/ords/" />
+<link rel="stylesheet" href="https://static.oracle.com/cdn/apex/26.1.6/app_ui/css/Core.min.css?v=26.1.6" type="text/css" />
+<link rel="stylesheet" href="https://static.oracle.com/cdn/apex/26.1.6/app_ui/css/Theme-Standard.min.css?v=26.1.6" type="text/css" />
+
+  <link rel="stylesheet" href="https://static.oracle.com/cdn/apex/26.1.6/libraries/oracle-fonts/oraclesans-apex.min.css?v=26.1.6" type="text/css" />
+
+  
+  <link rel="stylesheet" href="https://static.oracle.com/cdn/apex/26.1.6/apex_ui/css/Core.min.css?v=26.1.6" type="text/css" />
+<link rel="stylesheet" href="https://static.oracle.com/cdn/apex/26.1.6/apex_ui/css/Theme-Dark.min.css?v=26.1.6" type="text/css" />
+
+  <link rel="stylesheet" href="https://static.oracle.com/cdn/apex/26.1.6/css/apex_builder.min.css?v=26.1.6" type="text/css" />
+
+  <style nonce="5knIwVeF3iWNUF6szurh6w" >
+#htmlTabHolder 
+{
+    overflow: auto; 
+}
+
+#P1003_SQL_COMMAND1_CONTAINER
+{
+    overflow: hidden 
+}
+
+.a-Form-inputContainer
+{
+    height: 100%;
+}
+
+</style>
+
+  
+
+</head>
+<body class="  apex-top-nav apex-theme-dark-auto" >
+<noscript>You must run this product with JavaScript enabled.</noscript>
+<a href="#main" id="a_Body_skipToContent">Skip to Main Content</a>
+
+<form role="none" action="wwv_flow.accept?p_context=sql-workshop/sqlcommandprocessor/612515714099188" method="post" name="wwv_flow" id="wwvFlowForm" data-oj-binding-provider="none" novalidate >
+<input type="hidden" name="p_flow_id" value="4500" id="pFlowId" /><input type="hidden" name="p_flow_step_id" value="1003" id="pFlowStepId" /><input type="hidden" name="p_instance" value="612515714099188" id="pInstance" /><input type="hidden" name="p_page_submission_id" value="MjE2NTk1MDgzODE1NjkxNDE2ODg4NTE1NDQ0MDA4MzY1MTA2NzYx&#x2F;Q7qg4gBjUr0wWzSmFhwQMEil_l6p_1mrV6m6MwlcBH20ol8eR04LcNbFolIoqJEOOfK0Stw0xcYhvgWLYF2ydQ" id="pPageSubmissionId" /><input type="hidden" name="p_request" value="" id="pRequest" /><input type="hidden" name="p_reload_on_submit" value="A" id="pReloadOnSubmit" /><input type="hidden" value="sql-workshop&#x2F;sqlcommandprocessor&#x2F;612515714099188" id="pContext" /><input type="hidden" value="216595083815691416888515444008365106761" id="pSalt" />
+<script> 
+g_Running="SQL Statement Running";
+</script>
+<input type="hidden" name="P1003_POPUP" id="P1003_POPUP" data-type="VARCHAR2" value="0"><input type="hidden" name="P1003_SQL_COMMAND2" id="P1003_SQL_COMMAND2" data-type="CLOB" value=""><input type="hidden" name="P1003_QUERY_ID" id="P1003_QUERY_ID" data-type="VARCHAR2" value=""><input type="hidden" name="P1003_DESC_OBJ" id="P1003_DESC_OBJ" data-type="VARCHAR2" value=""><input type="hidden" name="P1003_RETURN_INTO" id="P1003_RETURN_INTO" data-type="VARCHAR2" value=""><input type="hidden" name="P1003_JOBID" id="P1003_JOBID" data-type="VARCHAR2" value=""><header class="b-Header"><div id="R386906842726682887" class=""  role="region" aria-label="Logo" ><a href="/ords/r/apex/workspace/home?session=612515714099188" class="b-Header-logo" title="Oracle&#x20;APEX&#x20;Home">
+      <svg class="b-Header-logoIcon" width="24" height="24" viewBox="0 0 24 24" role="img" aria-label="Oracle&#x20;APEX&#x20;Home">
+        <path d="M16.05 5C19.898 5 23 8.135 23 12.002C23 15.868 19.898 19 16.05 19L7.96 18.997C4.116 18.997 1 15.868 1 12.002C1 8.135 4.116 5 7.96 5H16.05ZM15.866 7.474H8.139C5.652 7.474 3.636 9.497 3.636 12.002C3.636 14.502 5.652 16.533 8.139 16.533H15.866C18.36 16.533 20.374 14.503 20.374 12.002C20.376 11.4085 20.2609 10.8204 20.0353 10.2715C19.8097 9.72255 19.478 9.22349 19.0593 8.8029C18.6405 8.3823 18.1429 8.04843 17.595 7.8204C17.047 7.59237 16.4595 7.47465 15.866 7.474Z" />
+      </svg>
+      <span class="b-Header-logoText" aria-hidden="true">Oracle APEX</span>
+    </a>
+</div><div id="R386906446198682887" class="b-Header-nav"  role="navigation" aria-label="APEX" ><div id="a_Header_menu" class=""  ><ul class="b-Header-navList"><li class="b-Header-navItem">
+  <a href="/ords/r/apex/app-builder/apps?session=612515714099188" class="b-Header-action a-Button--vertical" title="App Builder" data-hover-menu="appBuilderMenu_menu" data-menu-position="inline">
+    <span class="b-Header-actionIcon a-Icon icon-apex" aria-hidden="true"></span>
+    <span class="b-Header-actionText">App Builder</span>
+  </a>
+<li class="b-Header-navItem b-Header-navItem--current">
+  <a href="/ords/r/apex/sql-workshop/sql-workshop?session=612515714099188" aria-current="page" class="b-Header-action is-active a-Button--vertical" title="SQL Workshop" data-hover-menu="sqlWorkshopMenu_menu" data-menu-position="inline">
+    <span class="b-Header-actionIcon a-Icon icon-sql-workshop" aria-hidden="true"></span>
+    <span class="b-Header-actionText">SQL Workshop</span>
+  </a>
+<li class="b-Header-navItem">
+  <a href="/ords/r/apex/gallery/apps?session=612515714099188" class="b-Header-action " title="Gallery" >
+    <span class="b-Header-actionIcon a-Icon icon-app-gallery" aria-hidden="true"></span>
+    <span class="b-Header-actionText">Gallery</span>
+  </a>
+</li></ul></div></div><div id="R2935120974264108" class="b-Header-search"  role="search" aria-label="Spotlight" ><button class="b-Header-action " data-menu-position="inline" onclick="void(0);" type="button" id="header-spotlightSearch"   title="Search" data-action="spotlight-search" data-no-update="true">
+<span class="b-Header-actionIcon a-Icon icon-search" aria-hidden="true"></span>  <span class="b-Header-actionText">Search</span>
+</button></div><div id="R386906639708682887" class="b-Header-utilities"  role="navigation" aria-label="Utility" ><button class="b-Header-action " data-menu-position="inline" onclick="apex.navigation.redirect(&#x27;#action$a-dialog-open?url=\u00252Fords\u00252Fr\u00252Fapex\u00252Fapp-builder\u00252Fupgrade-information\u00253Frequest\u00253DUPGRADE_AVAILABLE\u002526clear\u00253D78\u002526session\u00253D612515714099188\u002526dialogCs\u00253DSDYp7KMA7C2BedhzbwdthKe3iN89y66Z5HanFPJZPWhtVPU-3Ceo71oaiejYWw-VAwjgVwDMbw0BaJdeWA-_mA\u0026appId=4000\u0026pageId=78\u0026tmpl=x-apex-5-0-wizard-dialog\u0026title=Oracle\u002520APEX\u002520Upgrade\u0026h=470\u0026w=800\u0026mxw=1200\u0026isModal=true\u0026dlgCls=\u0026pageCls=\u0026trgEl=\u002523header-upgradeAvailable&#x27;);" type="button" id="header-upgradeAvailable"   title="Upgrade&#x20;Available" >
+<span class="b-Header-actionIcon a-Icon icon-utilities-build-interval" aria-hidden="true"></span>  <span class="b-Header-actionText">Upgrade Available</span>
+</button><button class="b-Header-action " data-menu-position="inline" onclick="void(0);" type="button" id="header-adminMenu"   title="Administration" data-menu="adminMenu_menu">
+<span class="b-Header-actionIcon a-Icon icon-gears-alt" aria-hidden="true"></span>  <span class="b-Header-actionText">Administration</span>
+</button><button class="b-Header-action " data-menu-position="inline" onclick="void(0);" type="button" id="header-helpMenu"   title="Help" data-menu="helpMenu_menu">
+<span class="b-Header-actionIcon a-Icon icon-help" aria-hidden="true"></span>  <span class="b-Header-actionText">Help</span>
+</button></div><div id="R385816859034290012" class=""  role="navigation" aria-label="Account" ><a-dynamic-content region-id="R385816859034290012" ajax-identifier="UkVHSU9OIFRZUEV-fjM4NTgxNjg1OTAzNDI5MDAxMg&#x2F;TSRksLm7GIkNqVvovuKBpsYr7scSS2DEkG_TJCC6jSTD8pmO2nx3pyRrx5rx-2NIz5_4XOGruiWpc8Se16FxQw" >
+<div class="b-Header-user"><button class="b-Header-action b-Header-action--accountMenu" data-menu-position="inline" type="button" aria-label="Account" data-menu="accountMenu_menu" id="header-accountMenu"><span class="a-User a-User--md"><span class="a-User-initials u-color-16" aria-hidden="true" title="id_b633_sql_s67">ID</span></span></button></div></a-dynamic-content>
+</div></header>
+<div class="b-Content">
+  <div id="R387929033434561917" class="a-ControlBar apex-sql-workshop"  ><div id="R387929284740561918" class="a-ControlBar-col a-ControlBar-col--noPadding"  ><ul class="a-Breadcrumb"><li class="a-Breadcrumb-item"><a href="/ords/r/apex/sql-workshop/sql-workshop?session=612515714099188" class="a-Breadcrumb-label"><span class="u-VisuallyHidden">SQL Workshop</span><span class="a-Icon icon-breadcrumb-previous" title="SQL Workshop"></span></a></li><li class="a-Breadcrumb-item a-Breadcrumb-item is-active" aria-current="page"><span class="a-Breadcrumb-label">SQL Commands</span></li></ul></div><div id="R387929403973561918" class="a-ControlBar-col"  ><div id="apex-control-icons" class="a-Form a-Form--small a-Form--schemaSelect"  ><div class="a-Form-fieldContainer  apex-item-wrapper apex-item-wrapper--has-initial-value apex-item-wrapper--select-list has-helpbutton" id="P1003_SCHEMA_CONTAINER"><div class="a-Form-labelContainer">
+<label for="P1003_SCHEMA" id="P1003_SCHEMA_LABEL" class="a-Form-label">Schema</label>
+</div><div class="a-Form-inputContainer"><select  id="P1003_SCHEMA" name="P1003_SCHEMA"class="a-Form-select" onchange="sc_SetSchemaOnly()" data-native-menu="false"  size="1" ><option value="ID_B633_SQL_S67" selected="selected" >ID_B633_SQL_S67</option>
+</select><button class="a-Button a-Button--noUI a-Button--helpButton js-itemHelp" data-itemhelp="11765804246007547" title="Help&#x20;for&#x20;Schema."  aria-label="Help&#x20;for&#x20;Schema." tabindex="-1" type="button"><span class="a-Icon icon-help" aria-hidden="true"></span></button><span id="P1003_SCHEMA_error_placeholder" class="a-Form-error" data-template-id="488671029226029669_ET"></span></div></div></div></div></div><div id="adminMenu" class=""  ><div id="adminMenu_menu" class="" style="display:none;"><ul><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/workspace-admin/administration?session=612515714099188" title="" target="" >Administration</a></li>
+<li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="separator" title="" target="" >------</a></li>
+<li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/workspace-admin/monitor-activity?session=612515714099188" title="" target="" >Monitor Activity</a></li>
+<li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/workspace-admin/workspace-dashboard?session=612515714099188" title="" target="" >Dashboards</a></li>
+<li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="#action$a-dialog-open?url=%2Fords%2Fr%2Fapex%2Fworkspace-admin%2Fedit-profile%3Fclear%3D3%26session%3D612515714099188%26dialogCs%3DzfffWPhIAbulIbihEwLKn_HfDyTW7sQsWv4KeEg8wYXuszBSH8CBsR_TgfXnTgGeZwL-d-LdvXJhFSfeQAp7-Q%23pwd&appId=4350&pageId=3&tmpl=x-apex-5-0-dialog&title=Edit%20Profile&h=550&w=600&mxw=1200&isModal=true&dlgCls=&pageCls=&trgEl=%23adminMenu_menu&v=50943908896416" title="" target="" >Change My Password</a></li>
+</ul></div></div><div id="appBuilderMenu" class=""  ><div id="appBuilderMenu_menu" class="" style="display:none;"><ul><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/app-builder/create-application?fb_flow_id=&fb_flow_page_id=&clear=56,103,104,106,130,131,35,227,3020,3000,3001&session=612515714099188" title="" target="" >Create</a></li>
+<li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/app-builder/import?p460_file_type=FLOW_EXPORT&clear=460&session=612515714099188" title="" target="" >Import</a></li>
+<li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/app-builder/exportapp?fb_flow_id=&fb_flow_page_id=&clear=4900&session=612515714099188" title="" target="" >Export</a></li>
+<li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="separator" title="" target="" >-----</a></li>
+<li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="" title="" target="" >Workspace Utilities</a><ul><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/app-builder/workspace-utilities?session=612515714099188" title="" target="" >All Workspace Utilities</a></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="separator" title="" target="" >-----</a></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/app-builder/application-groups?clear=RP&session=612515714099188" title="" target="" >Application Groups</a></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/app-builder/apex-views?session=612515714099188" title="" target="" >Oracle APEX Views</a></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/app-builder/cross-application-reports?session=612515714099188" title="" target="" >Cross Application Reports</a></li></ul></li></ul></div></div><div id="sqlWorkshopMenu" class=""  ><div id="sqlWorkshopMenu_menu" class="" style="display:none;"><ul><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/sql-workshop/ob?session=612515714099188" title="" target="" >Object Browser</a></li>
+<li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/sql-workshop/sqlcommandprocessor?session=612515714099188" title="" target="">SQL Commands</a></li>
+<li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/sql-workshop/sql-scripts?session=612515714099188" title="" target="" >SQL Scripts</a></li>
+<li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="" title="" target="" >Utilities</a><ul><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/sql-workshop/utilities?session=612515714099188" title="" target="" >All Utilities</a></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="separator" title="" target="" >-----</a></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/data-workshop/data-load-unload?session=612515714099188" title="" target="" >Data Workshop</a></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/sql-workshop/blueprints?session=612515714099188" title="" target="" >Data Generator</a></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/sql-workshop/querybuilder?session=612515714099188" title="" target="" >Query Builder</a></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/sql-workshop/quick-sql?session=612515714099188" title="" target="" >Quick SQL</a></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/data-workshop/select-sample-dataset?session=612515714099188" title="" target="" >Sample Datasets</a></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/sql-workshop/generate-ddl?session=612515714099188" title="" target="" >Generate DDL</a></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/sql-workshop/describe-tables?session=612515714099188" title="" target="" >Describe Tables</a></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/sql-workshop/ui-defaults?session=612515714099188" title="" target="" >UI Defaults</a></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/sql-workshop/schema-comparison?session=612515714099188" title="" target="" >Schema Comparison</a></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/sql-workshop/create-package-on-a-table?session=612515714099188" title="" target="" >Methods on Tables</a></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/sql-workshop/recycle-bin?session=612515714099188" title="" target="" >Recycle Bin</a></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/sql-workshop/object-reports?session=612515714099188" title="" target="" >Object Reports</a></li></ul></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="/ords/r/apex/rest/ords-restful-services?session=612515714099188" title="" target="" >RESTful Services</a></li>
+<li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="#action$a-dialog-open?url=%2Fords%2Fr%2Fapex%2Fsql-workshop%2Fsql-developer-web%3Fclear%3D64%26session%3D612515714099188%26cs%3D3eXB2P4_pMQix13u49FtiCUIrisk8nwo7sv_eg1UCrRVA-itg-L6D4nuom3o4bV4LZFgITIf-crpHDmMun2Q-_Q%26dialogCs%3DQwMaDfakCjv9r7-ofTTRlhqRJscaJb941M4fOIFjyrtx02B2xmTTcxAU4MrUT2K1fZ3KU1QUKGk7JpHi0eGWqA&appId=4500&pageId=64&tmpl=x-apex-5-0-dialog&title=SQL%20Developer%20Web&h=340&w=480&mxw=1200&isModal=true&dlgCls=&pageCls=&trgEl=%23sqlWorkshopMenu_menu" title="" target="" >SQL Developer Web</a></li>
+</ul></div></div><div id="helpMenu" class=""  ><div id="helpMenu_menu" class="" style="display:none;"><ul><li data-id="helpLinkDocLib" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="https://oracleapex.com/doc242?context=4500:1003" title="" target="" >Documentation</a></li>
+<li data-id="helpLinkForum" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="https://oracleapex.com/forum" title="" target="" rel="noopener noreferrer external">Discussion Forum</a></li>
+<li data-id="helpLinkOTN" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="https://oracleapex.com" title="" target="" rel="noopener noreferrer external">Learn More about Oracle APEX</a></li>
+<li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="separator" title="" target="" >---</a></li>
+<li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="#action$a-dialog-open?url=%2Fords%2Fr%2Fapex%2Fworkspace-admin%2Fabout%3Fsession%3D612515714099188%26dialogCs%3D3RW3o0MlnoGtE8fCed4swyTGjkIXG1hX_5ekgK7Ow5HM2Sske1M5GD4g9j998yOs14LnjuXvyjFhiBUr9P3i-Q&appId=4350&pageId=9&tmpl=x-apex-5-0-dialog&title=About%20Oracle%20APEX&h=500&w=490&mxw=1200&isModal=true&dlgCls=&pageCls=&trgEl=%23helpMenu_menu&v=50943908900044" title="" target="" >About</a></li>
+</ul></div></div><div id="accountMenu" class=""  ><div id="accountMenu_menu" class="" style="display:none;"><ul><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="#action$a-dialog-open?url=%2Fords%2Fr%2Fapex%2Fworkspace-admin%2Fedit-profile%3Fsession%3D612515714099188%26dialogCs%3DzfffWPhIAbulIbihEwLKn_HfDyTW7sQsWv4KeEg8wYXuszBSH8CBsR_TgfXnTgGeZwL-d-LdvXJhFSfeQAp7-Q&appId=4350&pageId=3&tmpl=x-apex-5-0-dialog&title=Edit%20Profile&h=550&w=600&mxw=1200&isModal=true&dlgCls=&pageCls=&trgEl=%23accountMenu&v=50943908896416" title="" target="" >Edit Profile</a></li>
+<li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="#action$a-dialog-open?url=%2Fords%2Fr%2Fapex%2Fworkspace-admin%2Fpreferences%3Ff4350_p102_user_name%3DID_B633_SQL_S67%26session%3D612515714099188%26dialogCs%3DinUuvyLMeoTBtdbZ631jrrSRocl2heB5PWyPwUGAB2vskDDK3e48kqZOTehod6L2tUa_Z-1E2owGG-3qGaMnkQ&appId=4350&pageId=102&tmpl=x-apex-5-0-dialog&title=Preferences&h=372&w=640&mxw=1200&isModal=true&dlgCls=&pageCls=&trgEl=%23accountMenu&v=51107639846197" title="" target="" >Preferences</a></li>
+<li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="" title="" target="" >Appearance</a><ul><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="#action$change-ui-mode?change-ui-mode=standard-auto" title="" target="" >Automatic</a></li></ul></li><li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="separator" title="" target="" ></a></li>
+<li data-id="" data-disabled="" data-hide="" data-shortcut="" data-icon=""><a href="apex_authentication.logout?p_app_id=4500&p_session_id=612515714099188" title="" target="" >Sign out</a></li>
+</ul></div></div><input type="hidden" name="OB_OBJECT_NAME" id="OB_OBJECT_NAME" data-type="VARCHAR2" value=""><input type="hidden" name="P0_PPRTIMESTAMP" id="P0_PPRTIMESTAMP" data-type="VARCHAR2" value="1796368698646">
+  <div id="main" class="a-Body">
+    <main class="a-Main"><span id="APEX_SUCCESS_MESSAGE" data-template-id="690783685471803190_S" class="apex-page-success u-hidden"></span><span id="APEX_ERROR_MESSAGE" data-template-id="690783685471803190_E" class="apex-page-error u-hidden"></span><script src="//d.oracleinfinity.io/infy/acs/account/g81cwxmeg3/js/APEX/odc.js"></script>
+<script>
+// Send Data
+var cxDataObject = {
+"apex.version":"26.1",
+"apex.version.full":"26.1.6",
+"apex.app.id": "4500",
+"apex.app.lang": "",
+"apex.page.id": "1003",
+"apex.user.workspace.id": "197250690124072702",
+"apex.user.app.id": "",
+"apex.oci.region": "us-ashburn-1",
+"apex.oci.service": "ATP",
+"apex.oci.tier": "paid"};
+
+function sendIt(data){
+// DO NOT EDIT BELOW THIS LINE - ORA.view()
+window.ORA = window.ORA || {productReady: []};
+ORA.productReady.push(['analytics', function(cxDataObject) {return function() {return ORA.view({"data": cxDataObject})}}(cxDataObject)]);
+}
+
+sendIt(cxDataObject);
+</script><div id="saveDialog"  class="a-DialogRegion js-regionDialog js-draggable js-resizable js-modal js-dialog-size480x320"  style="display:none" title="Save SQL">
+  <div class="a-DialogRegion-body">
+<div class="a-Form-fieldContainer  apex-item-wrapper apex-item-wrapper--text-field has-helpbutton" id="P1003_SAVE_NAME_CONTAINER"><div class="a-Form-labelContainer">
+  <span class="a-Form-required"><span class="a-Icon icon-asterisk"></span></span><label for="P1003_SAVE_NAME" id="P1003_SAVE_NAME_LABEL" class="a-Form-label">Name</label>
+</div><div class="a-Form-inputContainer"><input type="text"  id="P1003_SAVE_NAME" name="P1003_SAVE_NAME" class="text_field&#x20;apex-item-text" value="" size="30" maxlength="2000" data-trim-spaces="NONE" data-enter-submit="false" data-is-page-item-type="true"  /><button class="a-Button a-Button--noUI a-Button--helpButton js-itemHelp" data-itemhelp="6470812902902555" title="Help&#x20;for&#x20;Name."  aria-label="Help&#x20;for&#x20;Name." tabindex="-1" type="button"><span class="a-Icon icon-help" aria-hidden="true"></span></button><span id="P1003_SAVE_NAME_error_placeholder" class="a-Form-error" data-template-id="488671190365029680_ET"></span></div></div><div class="a-Form-fieldContainer  apex-item-wrapper apex-item-wrapper--textarea has-helpbutton" id="P1003_SAVE_DESC_CONTAINER"><div class="a-Form-labelContainer">
+<label for="P1003_SAVE_DESC" id="P1003_SAVE_DESC_LABEL" class="a-Form-label">Description</label>
+</div><div class="a-Form-inputContainer"><div class="apex-item-group apex-item-group--textarea"><textarea name="P1003_SAVE_DESC" rows="4" cols="30" maxlength="32767"  id="P1003_SAVE_DESC" class="textarea&#x20;apex-item-textarea"  data-trim-spaces="NONE" data-resizable="true" ></textarea></div><button class="a-Button a-Button--noUI a-Button--helpButton js-itemHelp" data-itemhelp="6471725716906222" title="Help&#x20;for&#x20;Description."  aria-label="Help&#x20;for&#x20;Description." tabindex="-1" type="button"><span class="a-Icon icon-help" aria-hidden="true"></span></button><span id="P1003_SAVE_DESC_error_placeholder" class="a-Form-error" data-template-id="488671029226029669_ET"></span></div></div>
+  </div>
+  <div class="a-DialogRegion-buttons">
+     <div class="a-ButtonRegion a-ButtonRegion--dialogRegion">
+       <div class="a-ButtonRegion-wrap">
+         <div class="a-ButtonRegion-col a-ButtonRegion-col--left"><div class="a-ButtonRegion-buttons"></div></div>
+         <div class="a-ButtonRegion-col a-ButtonRegion-col--right"><div class="a-ButtonRegion-buttons"><button onclick="void(0);" class="a-Button " type="button"  id="B6472826193915838">Cancel</button><button onclick="void(0);" class="a-Button a-Button--hot " type="button"  id="B6474106585919640">Save</button></div></div>
+       </div>
+     </div>
+  </div>
+</div><div id="SqlAndResults" class=""  style="height:600px;width:100%;" 400px;"><div id="R1157686476230338225" class="resize"  ><div class="a-ButtonRegion a-ButtonRegion--wizard a-ButtonRegion--withItems a-ButtonRegion--slimPadding a-ButtonRegion--noBorder" id="scRightHeader"  role="region" aria-labelledby="scRightHeader_TITLE" >
+  <div class="a-ButtonRegion-wrap">
+    <div class="a-ButtonRegion-col a-ButtonRegion-col--left"><div class="a-ButtonRegion-buttons"></div></div>
+    <div class="a-ButtonRegion-col a-ButtonRegion-col--content">
+      <h2 id="scRightHeader_TITLE" class="a-ButtonRegion-title" data-apex-heading>Top Header</h2>
+      <div class="apex-grid-container">
+<div class="apex-row">
+<div class="apex-col apex-col-2 ">
+<div class="a-Form-fieldContainer  apex-item-wrapper apex-item-wrapper--has-initial-value plugin-com.oracle.apex.code-language has-helpbutton" id="P1003_CMD_LANGUAGE_CONTAINER"><div class="a-Form-labelContainer">
+<label for="P1003_CMD_LANGUAGE" id="P1003_CMD_LANGUAGE_LABEL" class="a-Form-label">Language</label>
+</div><div class="a-Form-inputContainer"><div class="a-Form-itemWrapper">
+<select name="P1003_CMD_LANGUAGE" size="1"  id="P1003_CMD_LANGUAGE" class="a-Form-select a-Form-select--conditions">
+<option selected="selected" value="SQL">SQL</option>
+<option  value="PLSQL">PL/SQL</option>
+</select>
+</div>
+<button class="a-Button a-Button--noUI a-Button--helpButton js-itemHelp" data-itemhelp="1928693836020541" title="Help&#x20;for&#x20;Language."  aria-label="Help&#x20;for&#x20;Language." tabindex="-1" type="button"><span class="a-Icon icon-help" aria-hidden="true"></span></button><span id="P1003_CMD_LANGUAGE_error_placeholder" class="a-Form-error" data-template-id="488671029226029669_ET"></span></div></div><input type="hidden" name="P1003_CMD_EDITOR_LANGUAGE" id="P1003_CMD_EDITOR_LANGUAGE" data-type="VARCHAR2" value=""><input type="hidden" data-for="P1003_CMD_EDITOR_LANGUAGE" value="8Br5OW8L34vlgB5yaPrs79xtuxnAYlulut09pJIbw3aRi6RqoxbIt0qzt1aVYKRKRPa1oRE24GwI-gjL_lul4Q">
+</div><div class="apex-col apex-col-2 ">
+<div class="a-Form-fieldContainer  apex-item-wrapper apex-item-wrapper--select-list has-helpbutton" id="P1003_MLE_ENV_CONTAINER"><div class="a-Form-labelContainer">
+<label for="P1003_MLE_ENV" id="P1003_MLE_ENV_LABEL" class="a-Form-label">Environment</label>
+</div><div class="a-Form-inputContainer"><select  id="P1003_MLE_ENV" name="P1003_MLE_ENV"class="a-Form-select" onchange="sc_SetMleEnvOnly()" data-native-menu="false"  size="1" ><option value="" selected="selected" >Default</option>
+</select><button class="a-Button a-Button--noUI a-Button--helpButton js-itemHelp" data-itemhelp="3016364673375330" title="Help&#x20;for&#x20;Environment."  aria-label="Help&#x20;for&#x20;Environment." tabindex="-1" type="button"><span class="a-Icon icon-help" aria-hidden="true"></span></button><span id="P1003_MLE_ENV_error_placeholder" class="a-Form-error" data-template-id="488671029226029669_ET"></span></div></div>
+</div><div class="apex-col apex-col-2 ">
+<div class="a-Form-fieldContainer  apex-item-wrapper apex-item-wrapper--has-initial-value apex-item-wrapper--select-list has-helpbutton" id="P1003_ROWS_CONTAINER"><div class="a-Form-labelContainer">
+<label for="P1003_ROWS" id="P1003_ROWS_LABEL" class="a-Form-label">Rows</label>
+</div><div class="a-Form-inputContainer"><select  id="P1003_ROWS" name="P1003_ROWS" class="selectlist&#x20;apex-item-select" data-native-menu="false"  size="1" ><option value="10" selected="selected" >10</option>
+<option value="15">15</option>
+<option value="20">20</option>
+<option value="30">30</option>
+<option value="50">50</option>
+<option value="100">100</option>
+<option value="200">200</option>
+<option value="500">500</option>
+<option value="1000">1000</option>
+<option value="5000">5000</option>
+<option value="10000">10000</option>
+<option value="100000">100000</option>
+</select><button class="a-Button a-Button--noUI a-Button--helpButton js-itemHelp" data-itemhelp="138940226594571588" title="Help&#x20;for&#x20;Rows."  aria-label="Help&#x20;for&#x20;Rows." tabindex="-1" type="button"><span class="a-Icon icon-help" aria-hidden="true"></span></button><span id="P1003_ROWS_error_placeholder" class="a-Form-error" data-template-id="488671029226029669_ET"></span></div></div>
+</div><div class="apex-col apex-col-2 ">
+<span id="P1003_ERASE_ICON"  class="display_only&#x20;apex-item-display-only" ><a href="javascript:setValue('P1003_SQL_COMMAND1','');$x('P1003_SQL_COMMAND1').focus();" class="a-Button a-Button--small">Clear Command</a></span>
+</div><div class="apex-col apex-col-2 ">
+<span id="P1003_FIND_ICON"  class="display_only&#x20;apex-item-display-only" ><a href="javascript:popupURL('f?p=4500:24:612515714099188:SC::24:P24_STATE:SC:');"
+    class="a-Button a-Button--small a-Button--padLeft">Find Tables</a></span><input type="hidden" name="P1003_LANGUAGE" id="P1003_LANGUAGE" data-type="VARCHAR2" value="en"><input type="hidden" data-for="P1003_LANGUAGE" value="U6gCsZSvvDN_d7DyLkyWybxTwyb6e349j-iq2GsFAmBuGf7XqBa-68TSoEABwo6wFVDsV54Y58pTymo9P8IptA">
+</div>
+</div>
+</div>
+      <div class="a-ButtonRegion-buttons"></div>
+    </div>
+    <div class="a-ButtonRegion-col a-ButtonRegion-col--right"><div class="a-ButtonRegion-buttons"><button onclick="void(0);" class="a-Button " type="button"  id="B10646217569354338">Save</button><button onclick="void(0);" class="a-Button a-Button--hot " type="button"  id="B10644629905348428">Run</button></div></div>
+  </div>
+</div><div id="scCommandHolder" class="a-Form--slimPadding resize d1"  ><div class="a-Form-fieldContainer resize apex-item-wrapper plugin-com.oracle.apex.code-editor" id="P1003_SQL_COMMAND1_CONTAINER"><div class="a-Form-labelContainer a-Form-labelContainer--visuallyhidden">
+<label for="P1003_SQL_COMMAND1" id="P1003_SQL_COMMAND1_LABEL" class="a-Form-label visuallyhidden">SQL Command</label>
+</div><div class="a-Form-inputContainer"><div id="P1003_SQL_COMMAND1_widget"><textarea id="P1003_SQL_COMMAND1" name="P1003_SQL_COMMAND1" rows="5"  class="a-Form-textarea--code"  style="display: none;" ></textarea></div><span id="P1003_SQL_COMMAND1_error_placeholder" class="a-Form-error" data-template-id="717397144393801382_ET"></span></div></div><input type="hidden" name="P1003_DICTIONARY_QUERY_ID" id="P1003_DICTIONARY_QUERY_ID" data-type="VARCHAR2" value=""><input type="hidden" data-for="P1003_DICTIONARY_QUERY_ID" value="Pkyq7dVRJ2IRyasF-6ITCxGUK1bFSZKwdm9IJtBifaAxkgvkyp1TinWU7fqxzbtaYZW9P10fiFJxreG0XXX1jQ"></div></div><div id="scBottomHolder" class="resize"  aria-live="polite"><ul class="b-LegacyTabs"><li><a href="javascript:ob_PPR_TAB('#')" class="tabcurrent" id="result_tab" onclick="html_TabClick(this,'resultsHolder');return false;" title="Results">Results</a></li><li><a href="javascript:ob_PPR_TAB('#')" id="explain_tab" onclick="sc_getPlan();html_TabClick(this,'explainHolder');return false;" title="Explain">Explain</a></li>
+
+<li><a href="javascript:ob_PPR_TAB('#')" id="describe_tab" onclick="sc_getDesc();html_TabClick(this,'describeHolder');return false;" title="Describe">Describe</a></li>
+
+<li><a href="javascript:ob_PPR_TAB('#')" id="savedsql_tab" onclick="sc_getSavedSQL();html_TabClick(this,'SavedSQLHolder');return false;" title="Saved SQL">Saved SQL</a></li>
+
+<li><a href="javascript:ob_PPR_TAB('#')" id="history_tab" onclick="sc_DisplayHist();html_TabClick(this,'historyHolder');return false;" title="History">History</a></li>
+
+</ul><div id="htmlTabHolder" class="resize"  ><div id="resultsHolder" class="fielddata"><span class="fielddata">
+Enter SQL statement or PL/SQL command and click Run to see the results.
+</span></div><div id="explainHolder" style="display:none;">
+<span class="fielddata">Enter the SQL statement and click Explain to see the Execution plan.</span></div><div id="describeHolder" style="display:none;"></div><div id="historyHolder" style="display:none;"></div><div id="SavedSQLHolder" style="display:none;"></div><div id="sql-schema-select" ></div></div></div></div></main>
+  </div>
+  
+</div><footer class="a-Footer">
+  <div class="a-Footer-info">
+    <span class="a-Footer-attribute">
+      <span role="img" class="a-Icon icon-user" title="User" aria-label="User"></span>
+      ID_B633_SQL_S67
+    </span>
+    <span class="a-Footer-attribute">
+      <span role="img" class="a-Icon icon-workspace" title="Workspace" aria-label="Workspace"></span>
+      ID_B633_SQL_S67
+    </span>
+    <span class="a-Footer-attribute">
+      <span role="img" class="a-Icon icon-language" title="Language" aria-label="Language"></span>
+      en
+    </span>
+    <span class="a-Footer-attribute">
+      <span role="img" class="a-Icon icon-sparkles" title="&{MSG_AI_SERVICE}." aria-label="&{MSG_AI_SERVICE}."></span>
+      <a href="f?p=4000:9800:612515714099188::NO">Enable AI</a>
+    </span>
+  </div>
+  <div class="a-Footer-copyright">Copyright &copy; 1999, 2026, Oracle and/or its affiliates.</div>
+  <div class="a-Footer-version">Oracle APEX 26.1.6</div>
+</footer>
+<input type="hidden" id="pPageFormRegionChecksums" value="&#x5B;&#x5D;">
+<input type="hidden" id="pPageItemsRowVersion" value="" /><input type="hidden" id="pPageItemsProtected" value="UDEwMDNfQ01EX0VESVRPUl9MQU5HVUFHRTpQMTAwM19MQU5HVUFHRTpQMTAwM19E.,SUNUSU9OQVJZX1FVRVJZX0lE&#x2F;tMO32yOHA8Tji0GQsGBnn5P-iWd1lKUHZl_C3_O_qv26IW_t4VqFYSsxsK0zHXVgQjp1U5wE7k0Eqpxriy8TQA" /></form>
+
+
+<script nonce="5knIwVeF3iWNUF6szurh6w">
+var apex_img_dir = "https:\u002F\u002Fstatic.oracle.com\u002Fcdn\u002Fapex\u002F26.1.6\u002F";
+var apex = {env: {DB_VERSION: 23,APP_USER: "ID_B633_SQL_S67",APP_ID: "4500",APP_PAGE_ID: "1003",APP_SESSION: "612515714099188",APP_FILES: "r\u002Fapex\u002F4500\u002Ffiles\u002Fstatic\u002Fv2460742113103\u002F",WORKSPACE_FILES: "r\u002Fapex\u002Ffiles\u002Fstatic\u002Fv2461335184617\u002F",APEX_VERSION: "26.1.6",APEX_BASE_VERSION: "26.1",COMPATIBILITY_MODE: 24.2,NONCE: "5knIwVeF3iWNUF6szurh6w",IS_RUNTIME: true},
+libVersions:{cropperJs:"1.6.2",domPurify:"3.4.13",fontapex:"2.5.1",fullcalendar:"6.1.20",hammer:"2.0.8",jquery:"3.7.1",jqueryUi:"1.14.1",maplibre:"6.7.0",mapboxGlRtlText:"0.3.0",markedJs:"17.0.4",prismJs:"1.30.0",oraclejet:"20.0.5",turndown:"7.2.2",monacoEditor:"0.55.1",lessJs:"4.6.3",terser:"5.46.0",fontApex:"2.5.1"}};document.querySelectorAll(".js-hidden").forEach( el => {   el.style.display = "none";   el.classList.remove("js-hidden");});
+</script>
+<script nonce="5knIwVeF3iWNUF6szurh6w" src="https://static.oracle.com/cdn/apex/26.1.6/libraries/apex/minified/desktop_all.min.js?v=26.1.6"></script>
+<script nonce="5knIwVeF3iWNUF6szurh6w" src="wwv_flow.js_messages?p_app_id=4500&p_lang=en&p_version=26.1.6-51107639838303&p_nls_settings=eyJudW1lcmljQ2hhcmFjdGVycyI6Ii4sIiwiY3VycmVuY3kiOiIkIiwiaXNvQ3VycmVuY3kiOiJBTUVSSUNBIiwiZHVhbEN1cnJlbmN5IjoiJCJ9"></script>
+<script nonce="5knIwVeF3iWNUF6szurh6w" src="wwv_flow.js_dialogs?p_app_id=4500&p_version=26.1.6-51107639838303"></script>
+<script nonce="5knIwVeF3iWNUF6szurh6w" src="https://static.oracle.com/cdn/apex/26.1.6/libraries/apex/minified/legacy_pre18.min.js?v=26.1.6"></script>
+<script nonce="5knIwVeF3iWNUF6szurh6w" src="https://static.oracle.com/cdn/apex/26.1.6/libraries/apex/minified/legacy_18.min.js?v=26.1.6"></script>
+<script nonce="5knIwVeF3iWNUF6szurh6w" src="https://static.oracle.com/cdn/apex/26.1.6/apex_ui/js/minified/builder_all.min.js?v=26.1.6"></script>
+
+<script nonce="5knIwVeF3iWNUF6szurh6w">
+apex.da.initDaEventList = function(){
+apex.da.gEventList = 
+[{"triggeringElementType":"JAVASCRIPT_EXPRESSION","triggeringElement":function(){ return (
+window
+);},"bindType":"bind","executionType":"IMMEDIATE","bindEventType":"pagehide","anyActionsFireOnInit":true,"actionList":[{"eventResult":true,"executeOnPageInit":true,"stopExecutionOnError":true,"affectedElementsType":"EVENT_SOURCE","javascriptFunction":apex.da.executeJavaScriptCode,"settings":{"javascriptCode":function(){
+sc_removeJob();
+}},"action":"NATIVE_JAVASCRIPT_CODE"}]},{"triggeringElementType":"BUTTON","triggeringButtonId":"B6472826193915838","bindType":"bind","executionType":"IMMEDIATE","bindEventType":"click","anyActionsFireOnInit":false,"actionList":[{"eventResult":true,"executeOnPageInit":false,"stopExecutionOnError":true,"javascriptFunction":apex.da.executeJavaScriptCode,"settings":{"javascriptCode":function(){
+sc_CancelSave();
+}},"action":"NATIVE_JAVASCRIPT_CODE"}]},{"triggeringElementType":"BUTTON","triggeringButtonId":"B6474106585919640","bindType":"bind","executionType":"IMMEDIATE","bindEventType":"click","anyActionsFireOnInit":false,"actionList":[{"eventResult":true,"executeOnPageInit":false,"stopExecutionOnError":true,"javascriptFunction":apex.da.executeJavaScriptCode,"settings":{"javascriptCode":function(){
+sc_saveSql();
+}},"action":"NATIVE_JAVASCRIPT_CODE"}]},{"triggeringElementType":"BUTTON","triggeringButtonId":"B10646217569354338","bindType":"bind","executionType":"IMMEDIATE","bindEventType":"click","anyActionsFireOnInit":false,"actionList":[{"eventResult":true,"executeOnPageInit":false,"stopExecutionOnError":true,"affectedElementsType":"REGION","affectedRegionId":"saveDialog","affectedRegionId":"saveDialog","javascriptFunction":apex.da.openCloseRegion,"settings":{"action":"openRegion"},"action":"NATIVE_OPEN_REGION"}]},{"triggeringElementType":"BUTTON","triggeringButtonId":"B10644629905348428","bindType":"bind","executionType":"IMMEDIATE","bindEventType":"click","anyActionsFireOnInit":false,"actionList":[{"eventResult":true,"executeOnPageInit":false,"stopExecutionOnError":true,"javascriptFunction":apex.da.executeJavaScriptCode,"settings":{"javascriptCode":function(){
+html_TabClick(html_GetElement('result_tab'),'resultsHolder');
+setTimeout(function() {
+    sc_getResults('612515714099188', true);
+},100);
+
+}},"action":"NATIVE_JAVASCRIPT_CODE"}]},{"executionType":"IMMEDIATE","bindEventType":"ready","anyActionsFireOnInit":false,"actionList":[{"eventResult":true,"stopExecutionOnError":true,"javascriptFunction":apex.da.executeJavaScriptCode,"settings":{"javascriptCode":function(){
+function execute(){
+    html_TabClick($x('result_tab'), 'resultsHolder');
+    // keeps the UI usable while waiting for results.
+    setTimeout(function () {
+      sc_getResults($v("pInstance"));
+    }, 1);
+}
+
+var isMacLike = apex.util.hasMacKeyboard();
+
+var editor = $('#P1003_SQL_COMMAND1_widget').codeEditor('getEditor');
+
+if( isMacLike ){
+    // special control key on Mac
+    // this won't override Insert Line Below as they are mapped to different keys
+    editor.addCommand(monaco.KeyMod.WinCtrl | monaco.KeyCode.Enter, execute);
+} else {
+    // regular control key for all other OSes
+    // this will override Insert Line Below, which is ok
+    editor.addCommand(monaco.KeyMod.CtrlCmd | monaco.KeyCode.Enter, execute);
+}
+}},"action":"NATIVE_JAVASCRIPT_CODE"}]},{"triggeringElementType":"ITEM","triggeringElement":"P1003_CMD_LANGUAGE","conditionElement":"P1003_CMD_LANGUAGE","triggeringConditionType":"EQUALS","triggeringConditionExpression":"JAVASCRIPT","bindType":"bind","executionType":"IMMEDIATE","bindEventType":"change","anyActionsFireOnInit":true,"actionList":[{"eventResult":false,"executeOnPageInit":true,"stopExecutionOnError":true,"affectedElementsType":"ITEM","affectedElements":"P1003_MLE_ENV","javascriptFunction":apex.da.hide,"settings":{"hideOnSameLine":false},"action":"NATIVE_HIDE"},{"eventResult":true,"executeOnPageInit":true,"stopExecutionOnError":true,"affectedElementsType":"ITEM","affectedElements":"P1003_MLE_ENV","javascriptFunction":apex.da.show,"settings":{"showOnSameLine":false},"action":"NATIVE_SHOW"}]},{"triggeringElementType":"ITEM","triggeringElement":"P1003_CMD_LANGUAGE","bindType":"bind","executionType":"IMMEDIATE","bindEventType":"change","anyActionsFireOnInit":true,"actionList":[{"eventResult":true,"executeOnPageInit":true,"stopExecutionOnError":true,"javascriptFunction":apex.da.executeJavaScriptCode,"settings":{"javascriptCode":function(){
+let editorLang = $v( "P1003_CMD_LANGUAGE" );
+if( editorLang === "JAVASCRIPT" ) {
+    editorLang = $.apex.codeEditor.LANG_JAVASCRIPT_MLE_SNIPPET;
+}
+$s( "P1003_CMD_EDITOR_LANGUAGE", editorLang );
+
+}},"action":"NATIVE_JAVASCRIPT_CODE"}]}];
+}
+</script>
+
+
+
+
+<script nonce="5knIwVeF3iWNUF6szurh6w" src="https://static.oracle.com/cdn/apex/26.1.6/sc/sc_core.js?v=26.1.6"></script>
+<script nonce="5knIwVeF3iWNUF6szurh6w">
+apex.jQuery(document).ready(function() {
+  apex.jQuery(".b-Content, .a-Body, .a-Main").addClass("resize");  
+  apex.theme.pageResizeInit();
+});
+
+</script>
+
+
+
+
+
+
+<script nonce="5knIwVeF3iWNUF6szurh6w" src="https://static.oracle.com/cdn/apex/26.1.6/libraries/apex/minified/widget.splitter.min.js?v=26.1.6"></script>
+<script nonce="5knIwVeF3iWNUF6szurh6w" src="https://static.oracle.com/cdn/apex/26.1.6/libraries/apex/minified/widget.toolbar.min.js?v=26.1.6"></script>
+<script nonce="5knIwVeF3iWNUF6szurh6w" src="https://static.oracle.com/cdn/apex/26.1.6/apex_ui/js/minified/builder.plugin.codeEditor.min.js?v=26.1.6"></script>
+<script nonce="5knIwVeF3iWNUF6szurh6w" src="https://static.oracle.com/cdn/apex/26.1.6/apex_ui/js/minified/widget.codeEditor.min.js?v=26.1.6"></script>
+
+<script nonce="5knIwVeF3iWNUF6szurh6w">
+apex.session.initTimeouts(180,{"idle_time_ms":3600000,"life_time_ms":22456000,"max_idle_time_ms":3600000},'\u002Fords\u002Fr\u002Fapex\u002Fworkspace\u002Fhome','\u002Fords\u002Fr\u002Fapex\u002Fworkspace\u002Fhome');
+apex.jQuery( function() {
+apex.page.init( this, function() {
+try {
+(function(){apex.widget.selectList("#P1003_SCHEMA",{"ajaxIdentifier":"SVRFTSBUWVBFfjUxMjB-MTE3NjU4MDQyNDYwMDc1NDc\u002F3Vg7X8ktJpJV9XEzG6HBNjkSqXSI9MO-WkOeNl2DLlYC5NRFfwvUmerq6Cc2QUpL_lTmqeUnIRCN869qFq4L-Q"});})();
+(function(){var e = apex.jQuery("#adminMenu_menu", apex.gPageContext$);
+if (e.hasClass("js-addActions")) {
+  apex.actions.addFromMarkup(e);
+}
+e.menu({ slide: e.hasClass("js-slide")});
+})();
+(function(){var e = apex.jQuery("#appBuilderMenu_menu", apex.gPageContext$);
+if (e.hasClass("js-addActions")) {
+  apex.actions.addFromMarkup(e);
+}
+e.menu({ slide: e.hasClass("js-slide")});
+})();
+(function(){var e = apex.jQuery("#sqlWorkshopMenu_menu", apex.gPageContext$);
+if (e.hasClass("js-addActions")) {
+  apex.actions.addFromMarkup(e);
+}
+e.menu({ slide: e.hasClass("js-slide")});
+})();
+(function(){var e = apex.jQuery("#helpMenu_menu", apex.gPageContext$);
+if (e.hasClass("js-addActions")) {
+  apex.actions.addFromMarkup(e);
+}
+e.menu({ slide: e.hasClass("js-slide")});
+})();
+(function(){var e = apex.jQuery("#accountMenu_menu", apex.gPageContext$);
+if (e.hasClass("js-addActions")) {
+  apex.actions.addFromMarkup(e);
+}
+e.menu({ slide: e.hasClass("js-slide")});
+})();
+(function(){apex.jQuery('#SqlAndResults').splitter(
+{"orientation":"vertical","positionedFrom":"end","noCollapse":true,"iframeFix":false,"collapsed":false,"minSize":100,"realTime":false,"restoreText":"Restore","collapseText":"Collapse","title":"Bottom Splitter",
+change: function(e, ui) {
+apex.server.plugin('UkVHSU9OIFRZUEV-fjExNTc2ODYzODY1ODIzMzgyMjQ\u002FSq5oCFWD4dK9_UhL31Bg72SVpQuOU5BNvewbaHa10WgILKebjSMV_Nud4lw9ORLAZFDAVcMO27KOHR8KXVIEdQ', {
+x01: (ui.lastPosition - ui.lastPosition % 1), x02: ui.collapsed}, {
+queue: {action: "lazyWrite", name: "s1157686386582338224"}, dataType: ""} );
+},
+"position":274
+});})();
+(function(){apex.jQuery(document).on("keydown", function(e) {
+if ( e.ctrlKey && e.which === 117 ) {
+if ( apex.jQuery.apex.splitter.nextSplitter( e.shiftKey ) ) {
+e.preventDefault();
+} }  });
+})();
+(function(){apex.widget.selectList("#P1003_MLE_ENV",{"nullValue":"","dependingOnSelector":"#P1003_SCHEMA","optimizeRefresh":true,"ajaxIdentifier":"SVRFTSBUWVBFfjUxMjB-MzAxNjM2NDY3MzM3NTMzMA\u002FHOh8pS1BEnviywalEDSGwwiawxqXJMUOb3VBP9yRjyiL9UBUYEWCaDEjQfy-QvAs5ke5nu7z9ZSIdOjo75PHWw"});})();
+(function(){apex.widget.selectList("#P1003_ROWS",{"ajaxIdentifier":"SVRFTSBUWVBFfjUxMjB-MTM4OTQwMjI2NTk0NTcxNTg4\u002FV6fqtwgPqh45jWic3pKrZOLbfgQOEq8NqaHYsY-C0_uTpjvDnw6WXZh9HfwrmcCp73rx5wlnkKdyJAQY-9jXtA"});})();
+(function(){apex.builder.plugin.codeEditor('#P1003_SQL_COMMAND1_widget',{
+"modeBasedOnItem":"P1003_CMD_EDITOR_LANGUAGE"
+,"adjustableHeight":false
+,"validate":false
+,"queryBuilder":true
+,"parsingSchema":"ID_B633_SQL_S67_ADMIN"
+,"readOnly":false
+,"ajaxIdentifier":"SVRFTSBUWVBFfjUxMjB-MTAxMDQwNDY0MjE2MzAzOQ\/SGB-lVyi9sYwRl3KhlfQKg54jiNL5rhMMGyf05F5bksji305lOS9e1Arhdmv8ncWxZ3CZ87Addh6bvfjKgh3mg"
+,"ariaLabel":"SQL Command"
+,"diffEditor":false
+,"aiEnabled":false
+,"ariaRequired":false
+,"maxLength":32767
+}
+);})();
+} catch(e) {apex.debug.error(e)};
+apex.item.waitForDelayLoadItems().done(function() {
+try {
+(function(){apex.da.initDaEventList();
+apex.da.init();})();
+
+sc_PageInit();
+
+$("body").trigger("resize");
+
+var resizeTimeout = 0;
+
+var editorWidget = $("#P1003_SQL_COMMAND1_widget");
+
+editorWidget.css("height", "100%");
+editorWidget.resize();
+
+// resize event is triggered twice
+// adding a timeout for resizing the code editor only once
+$('#scCommandHolder').on('resize', function(){
+    clearTimeout(resizeTimeout);
+    resizeTimeout = setTimeout(function(){
+        editorWidget.resize();
+    }, 100);
+});
+
+var runButton = $('#scRightHeader .a-Button--hot');
+
+if ( runButton.length ) {
+    runButton.click( function() {
+        apex.item("P1003_SQL_COMMAND1").setFocus();
+    });
+}
+
+} finally {
+apex.event.trigger(apex.gPageContext$,'apexreadyend');
+};
+});
+});
+});apex.pwa.cleanup( { serviceWorkerPath:'\u002Fords\u002Fr\u002Fapex\u002Fsql-workshop\u002Fsw.js?v=26.1.6-51107639838303\u0026lang=en' } );
+</script>
+
+</body>
+</html>
